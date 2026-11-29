@@ -128,7 +128,7 @@ footer a{color:var(--bone)}
     </div>
     <h1 class="brand-title">Obsidian</h1>
     <div class="hero-line" aria-hidden="true"></div>
-    <p class="hero-sub" data-ru="Спасибо, что пришли. 7 коротких вопросов — минута вашего времени." data-uz="Kelganingiz uchun rahmat. 7 ta qisqa savol — bir daqiqa.">Спасибо, что пришли. 7 коротких вопросов — минута вашего времени.</p>
+    <p class="hero-sub" data-ru="Спасибо, что пришли. 6 коротких вопросов — минута вашего времени." data-uz="Kelganingiz uchun rahmat. 6 ta qisqa savol — bir daqiqa.">Спасибо, что пришли. 6 коротких вопросов — минута вашего времени.</p>
   </section>
 
   <form id="survey" class="block" autocomplete="off">
@@ -189,17 +189,7 @@ footer a{color:var(--bone)}
     </fieldset>
 
     <fieldset class="q">
-      <legend data-ru="6. Как часто будете приходить?" data-uz="6. Qanchalik tez-tez kelasiz?">6. Как часто будете приходить?</legend>
-      <div class="chips">
-        <label class="chip"><input type="radio" name="q6" value="Каждую неделю"><span data-ru="Каждую неделю" data-uz="Har hafta">Каждую неделю</span></label>
-        <label class="chip"><input type="radio" name="q6" value="Пару раз в месяц"><span data-ru="Пару раз в месяц" data-uz="Oyiga 2 marta">Пару раз в месяц</span></label>
-        <label class="chip"><input type="radio" name="q6" value="Редко"><span data-ru="Редко" data-uz="Kamdan-kam">Редко</span></label>
-        <label class="chip"><input type="radio" name="q6" value="Впервые"><span data-ru="Впервые" data-uz="Birinchi marta">Впервые</span></label>
-      </div>
-    </fieldset>
-
-    <fieldset class="q">
-      <legend data-ru="7. Какой бонус вам интереснее?" data-uz="7. Qaysi bonus qiziqarliroq?">7. Какой бонус вам интереснее?</legend>
+      <legend data-ru="6. Какой бонус вам интереснее?" data-uz="6. Qaysi bonus qiziqarliroq?">6. Какой бонус вам интереснее?</legend>
       <div class="chips">
         <label class="chip"><input type="radio" name="q7" value="Новый аккаунт +50%"><span data-ru="Новый аккаунт +50%" data-uz="Yangi hisob +50%">Новый аккаунт +50%</span></label>
         <label class="chip"><input type="radio" name="q7" value="Пополнение"><span data-ru="Пополнение" data-uz="To'ldirish">Пополнение</span></label>
@@ -284,8 +274,7 @@ footer a{color:var(--bone)}
     var out=['Отзыв / опрос Obsidian'];
     var qs=[
       ['q1','1. Как узнали о нас'],['q2','2. Что понравилось'],['q3','3. Работа администраторов'],
-      ['q4','4. Что улучшить'],['q5','5. Какие игры хотите'],['q6','6. Как часто будете приходить'],
-      ['q7','7. Какой бонус интереснее']
+      ['q4','4. Что улучшить'],['q5','5. Какие игры хотите'],['q7','6. Какой бонус интереснее']
     ];
     qs.forEach(function(q){
       var checked=[].slice.call(document.querySelectorAll('input[name="'+q[0]+'"]:checked'));
